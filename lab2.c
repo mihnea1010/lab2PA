@@ -3,7 +3,7 @@
 
 int function(int x){
 	x=x-2;
-	x=function(x);
+	x=function(x);// ia sa vad daca se schimba ceva
 	return x;
 }
 
